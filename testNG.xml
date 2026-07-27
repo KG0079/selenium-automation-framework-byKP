@@ -1,0 +1,23 @@
+<suite
+    name="Parallel Suite"
+    parallel="tests"
+    thread-count="2">
+
+    <test name="Chrome Tests">
+
+        <classes>
+
+            <class name="tests.LoginTest"/>
+
+        </classes>
+
+    </test>
+
+    <test name="Checkout Tests">
+
+        <classes>
+
+            <class name="tests.CheckoutTest"/>
+</classes>
+</test>
+</suite>
